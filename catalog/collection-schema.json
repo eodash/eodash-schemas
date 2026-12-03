@@ -4490,6 +4490,14 @@
                       "type": "string",
                       "description": "Date format string for XYZ URL placeholder {time} (e.g. %Y_%m_%d)"
                     },
+                    "InstanceId": {
+                      "type": "string",
+                      "description": "Optional. Can be used for setting SH WMS INSTANCE_ID on a per collection basis if more than 1 SH account is used in the dashboard."
+                    },
+                    "CustomSHEnvId": {
+                      "type": "string",
+                      "description": "Optional. If more than 1 SH account is used in the dashboard, this field contains value of a suffix for SH InstanceId env variable (SH_INSTANCE_ID) used in CI. Example value 'POLAR' would request env var with _POLAR suffix."
+                    },
                     "SiteMapping": {
                       "description": "Key/value replacements for {site} placeholder in XYZ URLs matched with aoi_id",
                       "type": "object",
