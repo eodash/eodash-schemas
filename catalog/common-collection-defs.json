@@ -1835,6 +1835,10 @@
                     "type": "string",
                     "description": "Optional url to geoparquet file holding the STAC Items"
                 },
+                "FileSize": {
+                    "type": "boolean",
+                    "description": "Can be set for ParquetSource. If set to true, then file size of remote parquet is retrieved and saved. Performance enhancement."
+                },
                 "MergeAssets": {
                     "type": "boolean",
                     "description": "If assets of the same type are merged into one layer"
