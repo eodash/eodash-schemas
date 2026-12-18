@@ -133,10 +133,18 @@
         },
         "Legend": {
             "$ref": "#/definitions/Legend"
+        },
+        "LastUpdated": {
+            "$ref": "#/definitions/LastUpdated"
         }
     },
     "required": ["Name", "Title", "Description"],
     "definitions": {
+        "LastUpdated": {
+            "description": "When the data or configuration was last updated. Dates are interpreted as midnight UTC. Published as STAC updated metadata.",
+            "type": "string",
+            "anyOf": [{ "format": "date" }, { "format": "date-time" }]
+        },
         "Resources": {
             "type": "array",
             "maxItems": 1,
@@ -771,6 +779,9 @@
                         },
                         "Point": {
                             "$ref": "#/definitions/Point"
+                        },
+                        "LastUpdated": {
+                            "$ref": "#/definitions/LastUpdated"
                         }
                     }
                 }
@@ -803,6 +814,9 @@
                 },
                 "Bbox": {
                     "$ref": "#/definitions/Bbox"
+                },
+                "LastUpdated": {
+                    "$ref": "#/definitions/LastUpdated"
                 }
             }
         },
