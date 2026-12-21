@@ -2254,6 +2254,18 @@
       "type": "string",
       "description": "Either absolute URL or relative path (which root is taken from the <b>assets_endpoint</b> configured for the catalog) to colormap legend image file"
     },
+    "LastUpdated": {
+      "description": "When the data or configuration was last updated. Dates are interpreted as midnight UTC. Published as STAC updated metadata.",
+      "type": "string",
+      "anyOf": [
+        {
+          "format": "date"
+        },
+        {
+          "format": "date-time"
+        }
+      ]
+    },
     "Disable": {
       "type": "array",
       "items": {

@@ -2254,6 +2254,18 @@
     "Legend": {
       "type": "string",
       "description": "Either absolute URL or relative path (which root is taken from the <b>assets_endpoint</b> configured for the catalog) to colormap legend image file"
+    },
+    "LastUpdated": {
+      "description": "When the data or configuration was last updated. Dates are interpreted as midnight UTC. Published as STAC updated metadata.",
+      "type": "string",
+      "anyOf": [
+        {
+          "format": "date"
+        },
+        {
+          "format": "date-time"
+        }
+      ]
     }
   },
   "required": [
@@ -2262,6 +2274,18 @@
     "Description"
   ],
   "definitions": {
+    "LastUpdated": {
+      "description": "When the data or configuration was last updated. Dates are interpreted as midnight UTC. Published as STAC updated metadata.",
+      "type": "string",
+      "anyOf": [
+        {
+          "format": "date"
+        },
+        {
+          "format": "date-time"
+        }
+      ]
+    },
     "Resources": {
       "type": "array",
       "maxItems": 1,
@@ -4733,6 +4757,18 @@
               }
             ],
             "description": "Bounding box of the collection [minX, minY, maxX, maxY] based on the World Geodetic System (WGS84) format"
+          },
+          "LastUpdated": {
+            "description": "When the data or configuration was last updated. Dates are interpreted as midnight UTC. Published as STAC updated metadata.",
+            "type": "string",
+            "anyOf": [
+              {
+                "format": "date"
+              },
+              {
+                "format": "date-time"
+              }
+            ]
           }
         }
       },
@@ -6106,6 +6142,18 @@
                 "type": "array",
                 "format": "point",
                 "description": "Point location of the collection in EPSG:4326"
+              },
+              "LastUpdated": {
+                "description": "When the data or configuration was last updated. Dates are interpreted as midnight UTC. Published as STAC updated metadata.",
+                "type": "string",
+                "anyOf": [
+                  {
+                    "format": "date"
+                  },
+                  {
+                    "format": "date-time"
+                  }
+                ]
               }
             }
           },
@@ -7249,6 +7297,18 @@
           "type": "array",
           "format": "point",
           "description": "Point location of the collection in EPSG:4326"
+        },
+        "LastUpdated": {
+          "description": "When the data or configuration was last updated. Dates are interpreted as midnight UTC. Published as STAC updated metadata.",
+          "type": "string",
+          "anyOf": [
+            {
+              "format": "date"
+            },
+            {
+              "format": "date-time"
+            }
+          ]
         }
       }
     },
@@ -7298,6 +7358,18 @@
             }
           ],
           "description": "Bounding box of the collection [minX, minY, maxX, maxY] based on the World Geodetic System (WGS84) format"
+        },
+        "LastUpdated": {
+          "description": "When the data or configuration was last updated. Dates are interpreted as midnight UTC. Published as STAC updated metadata.",
+          "type": "string",
+          "anyOf": [
+            {
+              "format": "date"
+            },
+            {
+              "format": "date-time"
+            }
+          ]
         }
       }
     },
